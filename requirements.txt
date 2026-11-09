@@ -1,0 +1,9 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic-settings>=2.4
+pymongo>=4.13          # AsyncMongoClient (замена устаревшему Motor)
+dnspython>=2.6         # нужен для строк подключения mongodb+srv:// (Atlas)
+email-validator>=2.1   # для EmailStr
+python-multipart>=0.0.9  # логин через форму и загрузка файлов
+pyjwt>=2.8
+bcrypt>=4.1
